@@ -1,0 +1,235 @@
+{
+  "run_timestamp": "20260419_183431",
+  "papers": [
+    {
+      "pdf_path": "pdfs/qasper_paper_1.pdf",
+      "paper_title": "Cross-lingual Pre-training Based Transfer for Zero-shot Neural Machine Translation",
+      "dataset_index": 0,
+      "avg_total_score": 0.95,
+      "avg_generation_score": 0.95,
+      "avg_retrieval_score": 0.88,
+      "total_questions": 4,
+      "results": [
+        {
+          "pdf_path": "pdfs/qasper_paper_1.pdf",
+          "paper_title": "Cross-lingual Pre-training Based Transfer for Zero-shot Neural Machine Translation",
+          "question_index": 1,
+          "question": "which multilingual approaches do they compare with?",
+          "ground_truth": "BIBREF19, BIBREF20",
+          "rag_answer": " The provided document compares the results with the following multilingual approaches: pivoting, multilingual NMT (MNMT) BIBREF19, and cross-lingual transfer without pretraining BIBREF16.",
+          "elapsed_seconds": 17.25,
+          "retrieval_score": 0.9,
+          "generation_score": 1.0,
+          "embedding_model": "zembed-1"
+        },
+        {
+          "pdf_path": "pdfs/qasper_paper_1.pdf",
+          "paper_title": "Cross-lingual Pre-training Based Transfer for Zero-shot Neural Machine Translation",
+          "question_index": 2,
+          "question": "what are the pivot-based baselines?",
+          "ground_truth": "pivoting, pivoting$_{\\rm m}$",
+          "rag_answer": " The provided document mentions two types of pivot-based methods:\n\n1. Pivoting: This method first translates a source language into the pivot language, which is later translated to the target language. (BIBREF4, BIBREF5, BIBREF12)\n\n2. Pivot-synthetic: This method trains a source$\\rightarrow$target model with pseudo data generated from source-pivot or pivot-target parallel data. (BIBREF13, BIBREF14)\n\nThese two methods can be considered as the pivot-based baselines mentioned in the context.",
+          "elapsed_seconds": 14.79,
+          "retrieval_score": 0.9,
+          "generation_score": 1.0,
+          "embedding_model": "zembed-1"
+        },
+        {
+          "pdf_path": "pdfs/qasper_paper_1.pdf",
+          "paper_title": "Cross-lingual Pre-training Based Transfer for Zero-shot Neural Machine Translation",
+          "question_index": 3,
+          "question": "which datasets did they experiment with?",
+          "ground_truth": "Europarl, MultiUN",
+          "rag_answer": " The provided context mentions three datasets: DL-PS, devtest2006, test2006 (for Fr$\\rightarrow $Es and De$\\rightarrow $Fr), newstest2016 (for Ro$\\rightarrow $De), MultiUN corpus, and a named entities dataset from ilur.am.",
+          "elapsed_seconds": 10.61,
+          "retrieval_score": 0.8,
+          "generation_score": 0.8,
+          "embedding_model": "zembed-1"
+        },
+        {
+          "pdf_path": "pdfs/qasper_paper_1.pdf",
+          "paper_title": "Cross-lingual Pre-training Based Transfer for Zero-shot Neural Machine Translation",
+          "question_index": 4,
+          "question": "what language pairs are explored?",
+          "ground_truth": "De-En, En-Fr, Fr-En, En-Es, Ro-En, En-De, Ar-En, En-Ru",
+          "rag_answer": " The provided document explores the following language pairs: English (En), Arabic (Ar), Spanish (Es), Russian (Ru), French (Fr), German (De), and Romanian (Ro). Specifically, it mentions translation between English and each of the other languages, as well as mutual translations between Arabic, Spanish, and Russian. For evaluation, it also mentions translation from French to Spanish (Fr$\\rightarrow$Es) and German to French (De$\\rightarrow$Fr), and for a distant language pair, Romanian to German (Ro$\\rightarrow$De).",
+          "elapsed_seconds": 13.82,
+          "retrieval_score": 0.9,
+          "generation_score": 1.0,
+          "embedding_model": "zembed-1"
+        }
+      ]
+    },
+    {
+      "pdf_path": "pdfs/qasper_paper_2.pdf",
+      "paper_title": "pioNER: Datasets and Baselines for Armenian Named Entity Recognition",
+      "dataset_index": 1,
+      "avg_total_score": 0.83,
+      "avg_generation_score": 0.83,
+      "avg_retrieval_score": 0.93,
+      "total_questions": 3,
+      "results": [
+        {
+          "pdf_path": "pdfs/qasper_paper_2.pdf",
+          "paper_title": "pioNER: Datasets and Baselines for Armenian Named Entity Recognition",
+          "question_index": 1,
+          "question": "what ner models were evaluated?",
+          "ground_truth": "Stanford NER, spaCy 2.0 , recurrent model with a CRF top layer",
+          "rag_answer": " The provided document mentions three Named Entity Recognition (NER) models that were evaluated: Stanford NER, spaCy 2.0, and a recurrent model similar to BIBREF13 , BIBREF14 that uses bidirectional LSTM cells for character-based feature extraction and CRF.",
+          "elapsed_seconds": 10.65,
+          "retrieval_score": 0.9,
+          "generation_score": 1.0,
+          "embedding_model": "zembed-1"
+        },
+        {
+          "pdf_path": "pdfs/qasper_paper_2.pdf",
+          "paper_title": "pioNER: Datasets and Baselines for Armenian Named Entity Recognition",
+          "question_index": 2,
+          "question": "what is the source of the news sentences?",
+          "ground_truth": "ilur.am",
+          "rag_answer": " The source of the news sentences is ilur.am.",
+          "elapsed_seconds": 6.97,
+          "retrieval_score": 1.0,
+          "generation_score": 1.0,
+          "embedding_model": "zembed-1"
+        },
+        {
+          "pdf_path": "pdfs/qasper_paper_2.pdf",
+          "paper_title": "pioNER: Datasets and Baselines for Armenian Named Entity Recognition",
+          "question_index": 3,
+          "question": "did they use a crowdsourcing platform for manual annotations?",
+          "ground_truth": "False",
+          "rag_answer": " Yes, the provided context indicates that they used Amazon Mechanical Turk as a crowdsourcing platform for manual annotations.",
+          "elapsed_seconds": 7.7,
+          "retrieval_score": 0.9,
+          "generation_score": 0.5,
+          "embedding_model": "zembed-1"
+        }
+      ]
+    },
+    {
+      "pdf_path": "pdfs/qasper_paper_3.pdf",
+      "paper_title": "Identifying Dogmatism in Social Media: Signals and Models",
+      "dataset_index": 2,
+      "avg_total_score": 1.0,
+      "avg_generation_score": 1.0,
+      "avg_retrieval_score": 0.9,
+      "total_questions": 2,
+      "results": [
+        {
+          "pdf_path": "pdfs/qasper_paper_3.pdf",
+          "paper_title": "Identifying Dogmatism in Social Media: Signals and Models",
+          "question_index": 1,
+          "question": "what are the topics pulled from Reddit?",
+          "ground_truth": "politics, business, science, and AskReddit, and 1000 additional posts from the Reddit frontpage. ",
+          "rag_answer": " The context mentions four specific subreddits that posts were sampled from: politics, business, science, AskReddit, and the Reddit frontpage. Additionally, a larger dataset of 1.6 million posts was randomly sampled from the entire Reddit community between 2007 and 2015, but no specific subreddits are mentioned for this dataset.",
+          "elapsed_seconds": 11.66,
+          "retrieval_score": 0.9,
+          "generation_score": 1.0,
+          "embedding_model": "zembed-1"
+        },
+        {
+          "pdf_path": "pdfs/qasper_paper_3.pdf",
+          "paper_title": "Identifying Dogmatism in Social Media: Signals and Models",
+          "question_index": 2,
+          "question": "What predictive model do they build?",
+          "ground_truth": "logistic regression models",
+          "rag_answer": " The provided document describes the building of several predictive models, specifically:\n\n1. Baseline CRF model (LSTM-CRF) trained on crowdsourcing labeled data.\n2. A variant of the baseline CRF model (LSTM-CRF-VT), which is also trained on a voted corpus, similar to CRF-VT.\n3. LSTM-CRF model with crowd annotation learning (LSTM-Crowd) proposed by BIBREF4 nguyen2017aggregating.\n4. A system based on adversarial learning (ALCrowd), which is also based on crowd annotation learning.\n5. Logistic regression models for comparison, trained on unigram bag-of-words features (BOW), sentiment signals (SENT), linguistic features from earlier analyses (LING), and combinations of these features. BOW and SENT are used as baselines for the task.",
+          "elapsed_seconds": 20.59,
+          "retrieval_score": 0.9,
+          "generation_score": 1.0,
+          "embedding_model": "zembed-1"
+        }
+      ]
+    },
+    {
+      "pdf_path": "pdfs/qasper_paper_4.pdf",
+      "paper_title": "Adversarial Learning for Chinese NER from Crowd Annotations",
+      "dataset_index": 3,
+      "avg_total_score": 0.9,
+      "avg_generation_score": 0.9,
+      "avg_retrieval_score": 0.85,
+      "total_questions": 2,
+      "results": [
+        {
+          "pdf_path": "pdfs/qasper_paper_4.pdf",
+          "paper_title": "Adversarial Learning for Chinese NER from Crowd Annotations",
+          "question_index": 1,
+          "question": "What accuracy does the proposed system achieve?",
+          "ground_truth": "F1 scores of 85.99 on the DL-PS data,  75.15 on the EC-MT data and 71.53 on the EC-UQ data ",
+          "rag_answer": " The provided document does not contain information regarding the accuracy of the proposed system (ALCrowd). However, it does mention that compared with CRF, LSTM-CRF achieves better performances on all the three data, showing +6.12 F1 improvement on DL-PS, +4.51 on EC-MT, and +9.19 on EC-UQ. F1 score is a measure of the performance of text classification systems that combines precision (P) and recall (R), so it can be inferred that the LSTM-CRF component of the proposed system performs well according to these F1 improvements.",
+          "elapsed_seconds": 16.48,
+          "retrieval_score": 0.9,
+          "generation_score": 0.8,
+          "embedding_model": "zembed-1"
+        },
+        {
+          "pdf_path": "pdfs/qasper_paper_4.pdf",
+          "paper_title": "Adversarial Learning for Chinese NER from Crowd Annotations",
+          "question_index": 2,
+          "question": "What crowdsourcing platform is used?",
+          "ground_truth": "Unknown",
+          "rag_answer": " The provided document mentions that the crowdsourcing platform used is Amazon Mechanical Turk (AMT).",
+          "elapsed_seconds": 7.91,
+          "retrieval_score": 0.8,
+          "generation_score": 1.0,
+          "embedding_model": "zembed-1"
+        }
+      ]
+    },
+    {
+      "pdf_path": "pdfs/qasper_paper_5.pdf",
+      "paper_title": "Addressing word-order Divergence in Multilingual Neural Machine Translation for extremely Low Resource Languages",
+      "dataset_index": 4,
+      "avg_total_score": 0.67,
+      "avg_generation_score": 0.67,
+      "avg_retrieval_score": 0.83,
+      "total_questions": 3,
+      "results": [
+        {
+          "pdf_path": "pdfs/qasper_paper_5.pdf",
+          "paper_title": "Addressing word-order Divergence in Multilingual Neural Machine Translation for extremely Low Resource Languages",
+          "question_index": 1,
+          "question": "How do they match words before reordering them?",
+          "ground_truth": "Unknown",
+          "rag_answer": " The provided context does not contain specific information about how the words are matched before reordering them. However, it is mentioned that they use a system called CFILT-preorder which contains two re-ordering systems: (1) generic rules that apply to all Indian languages, and (2) hindi-tuned rules which improve the generic rules by incorporating improvements found through an error analysis of English-Hindi reordering. These Hindi-tuned rules have been found to improve reordering for many English to Indian language pairs.",
+          "elapsed_seconds": 14.77,
+          "retrieval_score": 0.8,
+          "generation_score": 0.8,
+          "embedding_model": "zembed-1"
+        },
+        {
+          "pdf_path": "pdfs/qasper_paper_5.pdf",
+          "paper_title": "Addressing word-order Divergence in Multilingual Neural Machine Translation for extremely Low Resource Languages",
+          "question_index": 2,
+          "question": "On how many language pairs do they show that preordering assisting language sentences helps translation quality?",
+          "ground_truth": "5",
+          "rag_answer": " The provided document shows results for five specific language pairs: Bengali-Hindi, Gujarati-Hindi, Marathi-Hindi, Tamil-Hindi, and Malayalam-Hindi.",
+          "elapsed_seconds": 9.41,
+          "retrieval_score": 0.9,
+          "generation_score": 1.0,
+          "embedding_model": "zembed-1"
+        },
+        {
+          "pdf_path": "pdfs/qasper_paper_5.pdf",
+          "paper_title": "Addressing word-order Divergence in Multilingual Neural Machine Translation for extremely Low Resource Languages",
+          "question_index": 3,
+          "question": "Which dataset(s) do they experiment with?",
+          "ground_truth": "IITB English-Hindi parallel corpus BIBREF22, ILCI English-Hindi parallel corpus",
+          "rag_answer": " The provided context mentions three datasets: DL-PS (in Dialog domain), EC-MT and EC-UQ (in E-commerce domain), and a named entities dataset from ilur.am.",
+          "elapsed_seconds": 9.51,
+          "retrieval_score": 0.8,
+          "generation_score": 0.2,
+          "embedding_model": "zembed-1"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "avg_total_score": 0.86,
+    "avg_generation_score": 0.86,
+    "avg_retrieval_score": 0.88,
+    "total_questions": 14,
+    "total_papers": 5
+  }
+}

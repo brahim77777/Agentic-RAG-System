@@ -1,0 +1,250 @@
+{
+  "run_timestamp": "20260418_212056",
+  "papers": [
+    {
+      "pdf_path": "pdfs/qasper_paper_1.pdf",
+      "paper_title": "Cross-lingual Pre-training Based Transfer for Zero-shot Neural Machine Translation",
+      "dataset_index": 0,
+      "avg_total_score": 0.57,
+      "avg_generation_score": 0.57,
+      "avg_retrieval_score": 0.75,
+      "total_questions": 4,
+      "results": [
+        {
+          "pdf_path": "pdfs/qasper_paper_1.pdf",
+          "paper_title": "Cross-lingual Pre-training Based Transfer for Zero-shot Neural Machine Translation",
+          "question_index": 1,
+          "question": "which multilingual approaches do they compare with?",
+          "ground_truth": "BIBREF19, BIBREF20",
+          "refined_query": "\"What specific multilingual comparison methods are being used in their analysis?\"",
+          "rag_answer": " The provided document mentions two specific multilingual comparison methods being used in their analysis:\n\n1. For translation evaluation, they use BLEU as the automatic metric for multiple language pairs (Fr-En-Es, De-En-Fr, Ro-En-De) where English acts as the pivot language.\n\n2. In terms of article classification, they do not rely on manual classification or inter-language links. Instead, their classification algorithm uses only an article's Wikidata entry's first instance of label's parent subclass of labels, which are language independent and can be used for any language. Outgoing links in articles are assigned the article's type they are leading to. Sentences are included in the training corpus only if they contain at least one named entity and all contained capitalized words have an outgoing link to an article of known type.",
+          "attempts": 1,
+          "elapsed_seconds": 38.54,
+          "retrieval_score": 0.8,
+          "generation_score": 0.8
+        },
+        {
+          "pdf_path": "pdfs/qasper_paper_1.pdf",
+          "paper_title": "Cross-lingual Pre-training Based Transfer for Zero-shot Neural Machine Translation",
+          "question_index": 2,
+          "question": "what are the pivot-based baselines?",
+          "ground_truth": "pivoting, pivoting$_{\\rm m}$",
+          "refined_query": "User query (rewritten): Could you provide information about the baseline methods that utilize pivot-based approaches?",
+          "rag_answer": " The provided document does not contain specific information about baseline methods that utilize pivot-based approaches. However, it mentions a strategy called DL-PS which is used for annotating sentences, but no details are given about its pivot-based nature or comparison with other pivot-based baselines.",
+          "attempts": 1,
+          "elapsed_seconds": 21.0,
+          "retrieval_score": 0.8,
+          "generation_score": 0.5
+        },
+        {
+          "pdf_path": "pdfs/qasper_paper_1.pdf",
+          "paper_title": "Cross-lingual Pre-training Based Transfer for Zero-shot Neural Machine Translation",
+          "question_index": 3,
+          "question": "which datasets did they experiment with?",
+          "ground_truth": "Europarl, MultiUN",
+          "refined_query": "Datasets used in their experiments?",
+          "rag_answer": " The provided document mentions two datasets used in their experiments: DL-PS (for Dialog and E-commerce domain) and EC-MT and EC-UQ for E-commerce domain.",
+          "attempts": 1,
+          "elapsed_seconds": 19.11,
+          "retrieval_score": 0.6,
+          "generation_score": 0.2
+        },
+        {
+          "pdf_path": "pdfs/qasper_paper_1.pdf",
+          "paper_title": "Cross-lingual Pre-training Based Transfer for Zero-shot Neural Machine Translation",
+          "question_index": 4,
+          "question": "what language pairs are explored?",
+          "ground_truth": "De-En, En-Fr, Fr-En, En-Es, Ro-En, En-De, Ar-En, En-Ru",
+          "refined_query": "\"Which specific language pair combinations are being investigated or studied?\"",
+          "rag_answer": " The provided document mentions three specific language pair combinations that are being investigated or studied: Fr$\\rightarrow $Es, De$\\rightarrow $Fr, and Ro$\\rightarrow $De. For the MultiUN corpus, English (En) is set as the pivot language with parallel data with other three languages which do not have parallel data between each other.",
+          "attempts": 1,
+          "elapsed_seconds": 21.59,
+          "retrieval_score": 0.8,
+          "generation_score": 0.8
+        }
+      ]
+    },
+    {
+      "pdf_path": "pdfs/qasper_paper_2.pdf",
+      "paper_title": "pioNER: Datasets and Baselines for Armenian Named Entity Recognition",
+      "dataset_index": 1,
+      "avg_total_score": 0.33,
+      "avg_generation_score": 0.33,
+      "avg_retrieval_score": 0.83,
+      "total_questions": 3,
+      "results": [
+        {
+          "pdf_path": "pdfs/qasper_paper_2.pdf",
+          "paper_title": "pioNER: Datasets and Baselines for Armenian Named Entity Recognition",
+          "question_index": 1,
+          "question": "what ner models were evaluated?",
+          "ground_truth": "Stanford NER, spaCy 2.0 , recurrent model with a CRF top layer",
+          "refined_query": "\"Which neural network models were assessed in the evaluation process?\"",
+          "rag_answer": " The provided document mentions that several strong baseline systems were evaluated, but it does not specify the exact type or names of the neural network models used.",
+          "attempts": 1,
+          "elapsed_seconds": 17.79,
+          "retrieval_score": 0.8,
+          "generation_score": 0.5
+        },
+        {
+          "pdf_path": "pdfs/qasper_paper_2.pdf",
+          "paper_title": "pioNER: Datasets and Baselines for Armenian Named Entity Recognition",
+          "question_index": 2,
+          "question": "what is the source of the news sentences?",
+          "ground_truth": "ilur.am",
+          "refined_query": "User query (rewritten): From where are the news statements originating?",
+          "rag_answer": " The provided document does not contain information regarding the origin of the news statements.",
+          "attempts": 1,
+          "elapsed_seconds": 18.14,
+          "retrieval_score": 0.9,
+          "generation_score": 0.0
+        },
+        {
+          "pdf_path": "pdfs/qasper_paper_2.pdf",
+          "paper_title": "pioNER: Datasets and Baselines for Armenian Named Entity Recognition",
+          "question_index": 3,
+          "question": "did they use a crowdsourcing platform for manual annotations?",
+          "ground_truth": "False",
+          "refined_query": "\"Was a crowdsourcing platform utilized for the purpose of manual annotations in this project?\"",
+          "rag_answer": " Yes, based on the provided context, it is stated that undergraduate students were hired to perform manual annotations as part of the project, which suggests that crowdsourcing was indeed utilized for this purpose.",
+          "attempts": 1,
+          "elapsed_seconds": 19.84,
+          "retrieval_score": 0.8,
+          "generation_score": 0.5
+        }
+      ]
+    },
+    {
+      "pdf_path": "pdfs/qasper_paper_3.pdf",
+      "paper_title": "Identifying Dogmatism in Social Media: Signals and Models",
+      "dataset_index": 2,
+      "avg_total_score": 0.8,
+      "avg_generation_score": 0.8,
+      "avg_retrieval_score": 0.8,
+      "total_questions": 2,
+      "results": [
+        {
+          "pdf_path": "pdfs/qasper_paper_3.pdf",
+          "paper_title": "Identifying Dogmatism in Social Media: Signals and Models",
+          "question_index": 1,
+          "question": "what are the topics pulled from Reddit?",
+          "ground_truth": "politics, business, science, and AskReddit, and 1000 additional posts from the Reddit frontpage. ",
+          "refined_query": "\"What specific topics are currently trending on Reddit?\"",
+          "rag_answer": " The provided document does not contain information regarding specific topics that were trending on Reddit. It only mentions subreddits such as politics, business, science, AskReddit, and the Reddit frontpage, but it doesn't specify if they were trending or not during the time period mentioned (January 2007 to March 2015).",
+          "attempts": 1,
+          "elapsed_seconds": 24.02,
+          "retrieval_score": 0.9,
+          "generation_score": 0.8
+        },
+        {
+          "pdf_path": "pdfs/qasper_paper_3.pdf",
+          "paper_title": "Identifying Dogmatism in Social Media: Signals and Models",
+          "question_index": 2,
+          "question": "What predictive model do they build?",
+          "ground_truth": "logistic regression models",
+          "refined_query": "User query (rewritten): Which specific predictive model is being constructed by them?",
+          "rag_answer": " The provided document does not contain information regarding the specific predictive model being constructed by them. However, it mentions that they use a baseline and proposed models, with vector representations of characters as basic inputs, which are obtained by looking-up table $\\mathbf {E}^W$. The character embeddings for these models are pretrained using one large-scale unlabeled data from user-generated content on the internet.",
+          "attempts": 1,
+          "elapsed_seconds": 23.31,
+          "retrieval_score": 0.7,
+          "generation_score": 0.8
+        }
+      ]
+    },
+    {
+      "pdf_path": "pdfs/qasper_paper_4.pdf",
+      "paper_title": "Adversarial Learning for Chinese NER from Crowd Annotations",
+      "dataset_index": 3,
+      "avg_total_score": 0.9,
+      "avg_generation_score": 0.9,
+      "avg_retrieval_score": 0.8,
+      "total_questions": 2,
+      "results": [
+        {
+          "pdf_path": "pdfs/qasper_paper_4.pdf",
+          "paper_title": "Adversarial Learning for Chinese NER from Crowd Annotations",
+          "question_index": 1,
+          "question": "What accuracy does the proposed system achieve?",
+          "ground_truth": "F1 scores of 85.99 on the DL-PS data,  75.15 on the EC-MT data and 71.53 on the EC-UQ data ",
+          "refined_query": "\"What is the reported accuracy level of the suggested system?\"",
+          "rag_answer": " The provided document does not contain information regarding the reported accuracy level of the suggested system.",
+          "attempts": 1,
+          "elapsed_seconds": 17.69,
+          "retrieval_score": 0.8,
+          "generation_score": 0.8
+        },
+        {
+          "pdf_path": "pdfs/qasper_paper_4.pdf",
+          "paper_title": "Adversarial Learning for Chinese NER from Crowd Annotations",
+          "question_index": 2,
+          "question": "What crowdsourcing platform is used?",
+          "ground_truth": "Unknown",
+          "refined_query": "\"Which specific crowdsourcing platform is being utilized?\"",
+          "rag_answer": " The provided document does not contain information regarding which specific crowdsourcing platform is being utilized.",
+          "attempts": 1,
+          "elapsed_seconds": 17.98,
+          "retrieval_score": 0.8,
+          "generation_score": 1.0
+        }
+      ]
+    },
+    {
+      "pdf_path": "pdfs/qasper_paper_5.pdf",
+      "paper_title": "Addressing word-order Divergence in Multilingual Neural Machine Translation for extremely Low Resource Languages",
+      "dataset_index": 4,
+      "avg_total_score": 0.7,
+      "avg_generation_score": 0.7,
+      "avg_retrieval_score": 0.8,
+      "total_questions": 3,
+      "results": [
+        {
+          "pdf_path": "pdfs/qasper_paper_5.pdf",
+          "paper_title": "Addressing word-order Divergence in Multilingual Neural Machine Translation for extremely Low Resource Languages",
+          "question_index": 1,
+          "question": "How do they match words before reordering them?",
+          "ground_truth": "Unknown",
+          "refined_query": "User query (rewritten): What process is used to align words prior to their rearrangement?",
+          "rag_answer": " The provided document does not contain information regarding the process used to align words prior to their rearrangement in the context given.",
+          "attempts": 1,
+          "elapsed_seconds": 18.2,
+          "retrieval_score": 0.8,
+          "generation_score": 0.8
+        },
+        {
+          "pdf_path": "pdfs/qasper_paper_5.pdf",
+          "paper_title": "Addressing word-order Divergence in Multilingual Neural Machine Translation for extremely Low Resource Languages",
+          "question_index": 2,
+          "question": "On how many language pairs do they show that preordering assisting language sentences helps translation quality?",
+          "ground_truth": "5",
+          "refined_query": "How many language pairs are there where it has been demonstrated that pre-ordering assisting language sentences improves translation quality?",
+          "rag_answer": " The provided document demonstrates pre-ordering of the assisting language improving translation quality for two specific language pairs: English to Hindi (parent task) and each of the primary source languages (Bengali, Gujarati, Marathi, Malayalam, Tamil) to Hindi (child tasks). So, there are a total of 6 language pairs where pre-ordering has been shown to improve translation quality.",
+          "attempts": 1,
+          "elapsed_seconds": 25.12,
+          "retrieval_score": 0.9,
+          "generation_score": 0.8
+        },
+        {
+          "pdf_path": "pdfs/qasper_paper_5.pdf",
+          "paper_title": "Addressing word-order Divergence in Multilingual Neural Machine Translation for extremely Low Resource Languages",
+          "question_index": 3,
+          "question": "Which dataset(s) do they experiment with?",
+          "ground_truth": "IITB English-Hindi parallel corpus BIBREF22, ILCI English-Hindi parallel corpus",
+          "refined_query": "\"What datasets were used in their experiments?\"",
+          "rag_answer": " The provided document mentions three datasets that were used in their experiments: DL-PS (for Dialog and E-commerce domain), EC-MT, and EC-UQ (for E-commerce domain). Additionally, they also used one large-scale unlabeled data from user-generated content on the internet for pretraining character embeddings.",
+          "attempts": 1,
+          "elapsed_seconds": 21.88,
+          "retrieval_score": 0.7,
+          "generation_score": 0.5
+        }
+      ]
+    }
+  ],
+    "notes":"The script now use a unified Rust-based pipeline for PDF loading and sliding-window chunking, replacing the old Python broken markdown functions",
+  "summary": {
+    "avg_total_score": 0.63,
+    "avg_generation_score": 0.63,
+    "avg_retrieval_score": 0.79,
+    "total_questions": 14,
+    "total_papers": 5
+  }
+}
